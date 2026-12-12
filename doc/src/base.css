@@ -1,0 +1,9 @@
+@font-face{font-family:Archivo;font-weight:900;src:url(../../fonts/archivo-900-latin.woff2) format('woff2')}
+@font-face{font-family:Archivo;font-weight:900;src:url(../../fonts/archivo-900-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+1E00-1EFF}
+@font-face{font-family:Manrope;font-weight:400 700;src:url(../../fonts/manrope-latin.woff2) format('woff2')}
+@font-face{font-family:Manrope;font-weight:400 700;src:url(../../fonts/manrope-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+1E00-1EFF}
+:root{--car:#915327;--vino:#482127;--caoba:#652d1a;--oro:#daae59;--crema:#f6ecdc;--noche:#1b0b0c}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1200px;overflow:hidden}
+body{font:400 18px/1.4 Manrope,system-ui,sans-serif;color:var(--vino);background:var(--crema)}
+.h{font-family:Archivo,system-ui,sans-serif;font-weight:900;text-transform:uppercase;letter-spacing:-.02em;line-height:.95}
